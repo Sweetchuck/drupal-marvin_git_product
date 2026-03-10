@@ -15,7 +15,7 @@ use Symfony\Component\Console\Attribute\AsCommand;
   hidden: TRUE,
 )]
 #[CliBootstrap(level: DrupalBootLevels::NONE)]
-final class MarvinGitHookPreReveiveCommand extends GitHookCommandBase {
+final class MarvinGitHookPreReceiveCommand extends GitHookCommandBase {
 
   public const string NAME = 'marvin:git-hook:pre-receive';
 
